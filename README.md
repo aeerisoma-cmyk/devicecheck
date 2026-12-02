@@ -4,7 +4,7 @@
 
 devicecheck opens your URLs on cloud iOS Simulators and Android emulators from [run.cloud](https://run.cloud), takes screenshots, reads each device's accessibility tree, and writes a side-by-side report. It tells you which tap targets are too small, which links have no label for screen readers, and where the devices disagree. A hard spend cap is built in, so a test run cannot surprise you.
 
-![devicecheck on Hacker News: iPhone, Android and iPad side by side](docs/demo.png)
+![devicecheck on Hacker News: iPhone, Android and iPad side by side](docs/demo.jpg)
 
 *Real run (2026-12-01) on https://news.ycombinator.com/. Screenshots are from cloud simulators and emulators, not physical phones.*
 
